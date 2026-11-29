@@ -1,0 +1,2 @@
+# shell scripts need unix line endings or bash can't run them
+*.sh text eol=lf

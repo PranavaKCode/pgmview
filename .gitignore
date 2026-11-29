@@ -1,0 +1,11 @@
+# build files
+obj/
+pgmview
+pgmview.exe
+
+# made by test.sh
+test_files/
+
+# frames made by make_frames.sh are big, so keep them out of git
+*.pgm
+*.wav
